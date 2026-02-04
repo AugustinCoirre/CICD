@@ -1,5 +1,5 @@
-bibliotheque/Emprunt.class
+bibliotheque\Emprunt.class
 Main.class
-bibliotheque/Client.class
-bibliotheque/Livre.class
-bibliotheque/BDDbilbio.class
+bibliotheque\Client.class
+bibliotheque\Livre.class
+bibliotheque\BDDbilbio.class
